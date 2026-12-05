@@ -5,6 +5,7 @@
 <div align="center">
 
 [![TrustVault Live](https://img.shields.io/badge/Live_Demo-TrustVault-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://trustvault-snowy.vercel.app/)
+[![SkillSwap AI Live](https://img.shields.io/badge/Live_Demo-SkillSwap_AI-4F46E5?style=for-the-badge&logo=githubpages&logoColor=white)](https://vishnu-e9.github.io/skillswap_ai/)
 [![Repositories](https://img.shields.io/badge/Explore-Repositories-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishnu-e9?tab=repositories)
 
 </div>
@@ -48,8 +49,8 @@
 | Project | Summary | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[TrustVault](https://github.com/vishnu-e9/TrustVault)** | Zero-trust confidential document platform with 6-digit email MFA/2FA, RBAC sharing, and immutable audit logs | Node.js, Express 5, MongoDB, JWT | [Repo](https://github.com/vishnu-e9/TrustVault) · [Live App](https://trustvault-snowy.vercel.app/) |
+| **[SkillSwap AI](https://github.com/vishnu-e9/skillswap_ai)** | Peer-to-peer skill exchange platform with JWT authentication, skill search, and swap request workflows | Node.js, Express 5, MongoDB, HTML/CSS/JS | [Repo](https://github.com/vishnu-e9/skillswap_ai) · [Live Demo](https://vishnu-e9.github.io/skillswap_ai/) |
 | **[AWS VPC Peering Project](https://github.com/vishnu-e9/aws-vpc-peering-project)** | Secure private IPv4 communication across non-overlapping VPCs via VPC Peering, custom route tables, and a Bastion Jump Host | AWS VPC, EC2, Route Tables, Security Groups | [Repo](https://github.com/vishnu-e9/aws-vpc-peering-project) |
-| **[SkillSwap AI](https://github.com/vishnu-e9/skillswap_ai)** | Peer-to-peer skill exchange platform with JWT authentication, skill search, and swap request workflows | Node.js, Express 5, MongoDB, HTML/CSS/JS | [Repo](https://github.com/vishnu-e9/skillswap_ai) |
 | **[Jenkins Java CI/CD](https://github.com/vishnu-e9/jenkins-java-project)** | Java Maven web application configured for automated CI/CD build and deployment pipelines | Java, Maven, Jenkins, JSP/CSS | [Repo](https://github.com/vishnu-e9/jenkins-java-project) |
 | **[Polly Audio Narrator](https://github.com/vishnu-e9/Polly-Powered-Audio-Narrator)** | Serverless text-to-speech pipeline converting uploaded S3 text files to audio using AWS Polly & Lambda | AWS Polly, Lambda, S3, IAM | [Repo](https://github.com/vishnu-e9/Polly-Powered-Audio-Narrator) |
 
